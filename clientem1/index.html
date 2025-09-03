@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CLIENTE M1</title>
+  <!-- p5 es opcional aquí, pero lo dejamos por la estructura del profe -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.0/lib/p5.min.js"></script>
+  <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="panel">
+    <h3>Móvil 1</h3>
+    <button id="perm">Solicitar permisos de sensores</button>
+    <p id="status">Estado: esperando…</p>
+    <p><code id="acc"></code></p>
+    <p><code id="gyr"></code></p>
+    <p><code id="tou"></code></p>
+  </div>
+
+  <script src="./sketch.js"></script>
+</body>
+</html>

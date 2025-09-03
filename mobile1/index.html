@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Móvil 1 — Sensores</title>
+  <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+  <style>
+    body{font-family:system-ui;margin:16px}
+    .box{padding:12px;border:1px solid #ddd;border-radius:10px;max-width:520px}
+    button{padding:8px 12px;border-radius:8px;border:0;background:#222;color:#fff;cursor:pointer}
+    p{margin:.3rem 0}
+    code{background:#f6f6f6;padding:2px 6px;border-radius:6px}
+  </style>
+</head>
+<body>
+  <h2>Móvil 1</h2>
+  <div class="box">
+    <p>Envía <strong>acelerómetro</strong>, <strong>giroscopio</strong> y <strong>touch</strong>.</p>
+    <button id="perm">Solicitar permisos de sensores</button>
+    <p id="status">Estado: esperando…</p>
+    <p><code id="acc"></code></p>
+    <p><code id="gyr"></code></p>
+    <p><code id="tou"></code></p>
+  </div>
+  <script src="./mobile1.js"></script>
+</body>
+</html>

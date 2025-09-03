@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Web Client — Mouse / Teclado / Audio / Video</title>
+  <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+  <style>
+    body{font-family:system-ui;margin:16px}
+    .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+    .card{padding:12px;border:1px solid #ddd;border-radius:10px}
+    button{padding:8px 12px;border-radius:8px;border:0;background:#222;color:#fff;cursor:pointer}
+    video{max-width:100%;border-radius:10px;display:none}
+    code{background:#f6f6f6;padding:2px 6px;border-radius:6px}
+  </style>
+</head>
+<body>
+  <h2>Webclient</h2>
+  <div class="grid">
+    <section class="card">
+      <h3>Mouse & Teclado</h3>
+      <p id="m">mouse: —</p>
+      <p id="k">keys: —</p>
+    </section>
+    <section class="card">
+      <h3>Audio</h3>
+      <button id="mic">Activar micrófono</button>
+      <p id="a">audio: —</p>
+    </section>
+    <section class="card">
+      <h3>Video</h3>
+      <button id="cam">Activar cámara</button>
+      <video id="v" autoplay playsinline muted></video>
+      <canvas id="vc" width="320" height="240" style="display:none"></canvas>
+      <p id="vm">motion: —</p>
+    </section>
+  </div>
+
+  <script src="./webclient.js"></script>
+</body>
+</html>
